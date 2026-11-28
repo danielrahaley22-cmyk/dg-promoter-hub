@@ -1,0 +1,423 @@
+{
+ "updated": "2026-11-29",
+ "folder": "https://drive.google.com/drive/folders/1vCKtep8X46rY1BpoY08ENHSgVwhzkQ-a",
+ "playbook": {
+  "id": "1GXI5hHxqS4kG1t658rhkHE397_Z8U0w4",
+  "title": "Promoter Playbook"
+ },
+ "sections": [
+  {
+   "id": "flyers",
+   "title": "Flyers",
+   "folder": "1DT3k6AoKI84ojvgmXLJ6_IDUvCc4k7Qa",
+   "items": [
+    {
+     "id": "1_gbigXFpwYiMr0IW4DRA9HR-WAvbG1AQ",
+     "title": "Melbourne \u00b7 Full lineup",
+     "file": "DGXXL_MEL.jpg",
+     "type": "image",
+     "sizeMB": 0.8
+    },
+    {
+     "id": "1yhVFCwGRju6WVu8yV8TZB1TrmRBFh8uR",
+     "title": "Sydney \u00b7 Full lineup",
+     "file": "DGXXL_SYD.jpg",
+     "type": "image",
+     "sizeMB": 0.8
+    },
+    {
+     "id": "1oW2kGK6yKuDP_ta_3Fudax2XVlsUhENV",
+     "title": "Brisbane \u00b7 Full lineup",
+     "file": "DGXXL_BRIS.jpg",
+     "type": "image",
+     "sizeMB": 0.7
+    },
+    {
+     "id": "1qIzAKJjOeDbcwx68Q1f4oqwbAVLhd1NQ",
+     "title": "Perth \u00b7 Full lineup",
+     "file": "DGXXL_PER.jpg",
+     "type": "image",
+     "sizeMB": 0.7
+    },
+    {
+     "id": "1EKiO-Gx-NTZlbHVBb2vxr47l22_AyxrR",
+     "title": "Adelaide \u00b7 Full lineup",
+     "file": "DGXXL_ADL.jpg",
+     "type": "image",
+     "sizeMB": 0.6
+    },
+    {
+     "id": "15kgw0RPqqJH54Htc5Bw_Ml2yBHQkV4Hq",
+     "title": "Melbourne \u00b7 Themed story",
+     "file": "DGXXL_MELB_Story.png",
+     "type": "image",
+     "sizeMB": 7.7
+    },
+    {
+     "id": "1cbKJmGm-nNoCryNmfiT0KYU_dX8i0UHl",
+     "title": "Sydney \u00b7 Themed story",
+     "file": "DGXXL_SYD_Story.png",
+     "type": "image",
+     "sizeMB": 7.6
+    },
+    {
+     "id": "1uLCSNk0A5XOMrV7ozPL7y_uqA_HhiTFJ",
+     "title": "Brisbane \u00b7 Themed story",
+     "file": "DGXXL_BRIS_Story.png",
+     "type": "image",
+     "sizeMB": 9.3
+    },
+    {
+     "id": "1ZRdFllRWSQGawjAYKYRaN-TpUceU1oKf",
+     "title": "Perth \u00b7 Themed story",
+     "file": "DGXXL_PER_Story.png",
+     "type": "image",
+     "sizeMB": 8.2
+    },
+    {
+     "id": "15N28owuzcRpvs-A3nvc_ptPdoQ2othOd",
+     "title": "Adelaide \u00b7 Themed story",
+     "file": "DGXXL_ADE_Story.png",
+     "type": "image",
+     "sizeMB": 8.8
+    }
+   ]
+  },
+  {
+   "id": "artist-tiles",
+   "title": "Artist tiles",
+   "folder": "1qZFrF7xepeFzM57EIYEuQ3t-HfFioYet",
+   "items": [
+    {
+     "id": "1j12s_b_xQa9PM_liGVXKqajP4Aff-JQP",
+     "title": "6EJOU",
+     "file": "DGXXL_6EJOU_Story.png",
+     "type": "image",
+     "sizeMB": 5.5
+    },
+    {
+     "id": "1X6VDvMtmYgbKff3Wtqt9aZ00g17W3os3",
+     "title": "ADAM BARTAS",
+     "file": "DGXXL_ADAM_BARTAS_Story.png",
+     "type": "image",
+     "sizeMB": 5.2
+    },
+    {
+     "id": "1FzSuKmPwo07sizxw0iZyM5YpYVTqUniF",
+     "title": "ANDEREX",
+     "file": "DGXXL_ANDEREX_Story.png",
+     "type": "image",
+     "sizeMB": 5.9
+    },
+    {
+     "id": "1z1IQ8qpBXgEPexY18aZNp2B9j8IgZ1oF",
+     "title": "ASLO",
+     "file": "DGXXL_ASLO_Story.png",
+     "type": "image",
+     "sizeMB": 5.5
+    },
+    {
+     "id": "1ifwzW_ryGiATgr-IKcz8cXg1kQ8nYq-Q",
+     "title": "BORIS BREJCHA",
+     "file": "DGXXL_BORIS_BREJCHA_Story.png",
+     "type": "image",
+     "sizeMB": 5.5
+    },
+    {
+     "id": "1ZSrS9AjQg5xlX047nXUa8tIlxwyC8LBX",
+     "title": "CLAPTONE",
+     "file": "DGXXL_CLAPTONE_Story.png",
+     "type": "image",
+     "sizeMB": 5.8
+    },
+    {
+     "id": "14MEyhxESVVpleIWKBY_lKKsbE3RRmyyh",
+     "title": "CRUSY",
+     "file": "DGXXL_CRUSY_Story.png",
+     "type": "image",
+     "sizeMB": 5.8
+    },
+    {
+     "id": "17qf2nQDOyOMsT7u3tKY48_EZow8lTBnI",
+     "title": "DARUDE",
+     "file": "DGXXL_DARUDE_Story.png",
+     "type": "image",
+     "sizeMB": 5.3
+    },
+    {
+     "id": "164O5VjpmiI0_cSeX0XhJKBlSy2XwEiDE",
+     "title": "DEKEL",
+     "file": "DGXXL_DEKEL_Story.png",
+     "type": "image",
+     "sizeMB": 5.7
+    },
+    {
+     "id": "1irkp0VeWzmx7YW5KjCQJ8Q9FZMsVAzTM",
+     "title": "DON DARKOE",
+     "file": "DGXXL_DON_DARKOE_Story.png",
+     "type": "image",
+     "sizeMB": 5.6
+    },
+    {
+     "id": "1a0Jx8csCwotIbAtwSpW3a3S-KOS8-Bdv",
+     "title": "EFESIAN",
+     "file": "DGXXL_EFESIAN_Story.png",
+     "type": "image",
+     "sizeMB": 5.3
+    },
+    {
+     "id": "18puE8aU8KAQP9IQ4y74K9dZ2CRvWtn5-",
+     "title": "HAVANA BROWN",
+     "file": "DGXXL_HAVANA_BROWN_Story.png",
+     "type": "image",
+     "sizeMB": 6.6
+    },
+    {
+     "id": "1wSf_IT4n-qftmsGeE0qcQK3RsdyLEStl",
+     "title": "HOLY PRIEST",
+     "file": "DGXXL_HOLY_PRIEST_Story.png",
+     "type": "image",
+     "sizeMB": 5.3
+    },
+    {
+     "id": "1t6pvUfUu89ravTRURIq544LG0fE4Ti0F",
+     "title": "ISH K",
+     "file": "DGXXL_ISH_K_Story.png",
+     "type": "image",
+     "sizeMB": 5.6
+    },
+    {
+     "id": "1hyinxfRK91XboL2sKnYJJs_WTZ0_XtSo",
+     "title": "JAIDE ROSE",
+     "file": "DGXXL_JAIDE_ROSE_Story.png",
+     "type": "image",
+     "sizeMB": 5.8
+    },
+    {
+     "id": "1REXEQ7TzdHcf1NIawDy0Y90uNNLzWPAd",
+     "title": "JUSTICE PATTERSON",
+     "file": "DGXXL_JUSTICE_PATTERSON_Story.png",
+     "type": "image",
+     "sizeMB": 5.6
+    },
+    {
+     "id": "1nG6lipcx7Z4zAGQ5oKDTKSqdVHP0v2X7",
+     "title": "KAYA",
+     "file": "DGXXL_KAYA_Story.png",
+     "type": "image",
+     "sizeMB": 5.7
+    },
+    {
+     "id": "1JLALo97qxAH5JhZFI3oQuCFxxBOYoQsq",
+     "title": "KITSUNE",
+     "file": "DGXXL_KITSUNE_Story.png",
+     "type": "image",
+     "sizeMB": 5.6
+    },
+    {
+     "id": "1ApDFvUjtp6Ixe_sIqOSG6Me_9P-AHJ3y",
+     "title": "LITTLE FRITTER",
+     "file": "DGXXL_LITTLE_FRITTER_Story.png",
+     "type": "image",
+     "sizeMB": 5.7
+    },
+    {
+     "id": "149mjkZZAwyAPx0tSPz-655mTCPTlpGY5",
+     "title": "MEGAPIXEL",
+     "file": "DGXXL_MEGAPIXEL_Story.png",
+     "type": "image",
+     "sizeMB": 5.7
+    },
+    {
+     "id": "15a2qiklBKsYBKM3LEcKshUFSYkOCBM1K",
+     "title": "MISS JADE",
+     "file": "DGXXL_MISS_JADE_Story.png",
+     "type": "image",
+     "sizeMB": 6.0
+    },
+    {
+     "id": "1wIHyC5GSdANNjtCP2K5ov7HVH0kW7k8v",
+     "title": "NEELIX",
+     "file": "DGXXL_NEELIX_Story.png",
+     "type": "image",
+     "sizeMB": 5.7
+    },
+    {
+     "id": "1dZTXef2xurXU0E2QJ_xglUft13kdKXVQ",
+     "title": "NIK KASTEL",
+     "file": "DGXXL_NIK_KASTEL_Story.png",
+     "type": "image",
+     "sizeMB": 5.5
+    },
+    {
+     "id": "1nk7Qe6m5aje5tWl80bG6PAON6aiAwvNO",
+     "title": "NIOTECH",
+     "file": "DGXXL_NIOTECH_Story.png",
+     "type": "image",
+     "sizeMB": 5.5
+    },
+    {
+     "id": "1835TFlAwFZFsWDA0VkBKPMuPLHGIVHIi",
+     "title": "PARACEK",
+     "file": "DGXXL_PARACEK_Story.png",
+     "type": "image",
+     "sizeMB": 5.9
+    },
+    {
+     "id": "1TH6vNjotg-yzqHNOOAL5im7oGBcslGl5",
+     "title": "SAMUEL MORIERO",
+     "file": "DGXXL_SAMUEL_MORIERO_Story.png",
+     "type": "image",
+     "sizeMB": 5.6
+    },
+    {
+     "id": "1vQlmIHpm2kSFnj8lDctkmM9upbcvXyMC",
+     "title": "SHORTROUND",
+     "file": "DGXXL_SHORTROUND_Story.png",
+     "type": "image",
+     "sizeMB": 5.5
+    },
+    {
+     "id": "1M3XBMAe1-ER6HICWetQ6O6PD0JZprVIG",
+     "title": "SHTUBY",
+     "file": "DGXXL_SHTUBY_Story.png",
+     "type": "image",
+     "sizeMB": 5.2
+    },
+    {
+     "id": "1tOTHV062Ri18zwJ8HFw_2zrjkwPdU976",
+     "title": "SZP",
+     "file": "DGXXL_SZP_Story.png",
+     "type": "image",
+     "sizeMB": 5.8
+    }
+   ]
+  },
+  {
+   "id": "aftermovies",
+   "title": "Aftermovies",
+   "folder": "12gwM0_pcsUX8pacSlS_5-XLwNvH-X-EB",
+   "items": [
+    {
+     "id": "14Ws1Rujv0W8xSUlRFWvGMfACfOuIH19F",
+     "title": "Reel1",
+     "file": "Reel1.mp4",
+     "type": "video",
+     "sizeMB": 43.9
+    },
+    {
+     "id": "1hfB5vig55uOgLCUyYZyifk4NXxUJTCUf",
+     "title": "DGReel2 4 iris3",
+     "file": "DGReel2_4_iris3.mp4",
+     "type": "video",
+     "sizeMB": 45.3
+    },
+    {
+     "id": "1AVrhTmaYzFHG1AbH7cWY6j7iJrxw0JDH",
+     "title": "DGReel5 1 iris3",
+     "file": "DGReel5_1_iris3.mp4",
+     "type": "video",
+     "sizeMB": 53.8
+    },
+    {
+     "id": "1mEWzJZpqz0iUQoDLdWFeWUCmo790OkIv",
+     "title": "DG landscape",
+     "file": "DG landscape.mp4",
+     "type": "video",
+     "sizeMB": 55.8
+    },
+    {
+     "id": "1ZKYxSvECcE0E7coSEJIBbnGwJvoCyC2h",
+     "title": "DG Melb 5 Resolve 1 iris3",
+     "file": "DG Melb 5_Resolve_1_iris3.mp4",
+     "type": "video",
+     "sizeMB": 212.8
+    }
+   ]
+  },
+  {
+   "id": "event-theme",
+   "title": "Event theme",
+   "folder": "1-pYNXqvo2TqD_wNLZH-Djr0bfk5Fo7Pl",
+   "items": [
+    {
+     "id": "10Nm4ze89UQDpQJCaGCFTeienrPzdBhD0",
+     "title": "THEME DROP",
+     "file": "THEME DROP",
+     "type": "video",
+     "sizeMB": 298.8
+    },
+    {
+     "id": "1wSZeSZeSH6zZjbteeha0BmVH3mQ8DXm2",
+     "title": "MOTHER MELBOURNE",
+     "file": "MOTHER_MELBOURNE.mp4",
+     "type": "video",
+     "sizeMB": 17.7
+    },
+    {
+     "id": "1iKvzpLY_MfEji-SF0y6XAW4MlE5gRw5_",
+     "title": "MOTHER MELBOURNE Landing",
+     "file": "MOTHER_MELBOURNE_Landing.mp4",
+     "type": "video",
+     "sizeMB": 30.9
+    },
+    {
+     "id": "1Ygu1lZAOUnC6NFSjm09DRCxgc0TnCbN-",
+     "title": "FIRE SYDNEY",
+     "file": "FIRE_SYDNEY.mp4",
+     "type": "video",
+     "sizeMB": 22.9
+    },
+    {
+     "id": "1g0as2cXZezgF5lkRLxe0I54_tuGU4Cs_",
+     "title": "FOREST BRISBANE",
+     "file": "FOREST_BRISBANE.mp4",
+     "type": "video",
+     "sizeMB": 30.1
+    },
+    {
+     "id": "1B5AD0sgVHltX-J_UWkzvgy-DYnN3-dsf",
+     "title": "WATER ADELAIDE",
+     "file": "WATER_ADELAIDE.mp4",
+     "type": "video",
+     "sizeMB": 41.7
+    }
+   ]
+  },
+  {
+   "id": "steve-aoki",
+   "title": "Steve Aoki",
+   "folder": "1iHW8R5TzvM4vZ5VL8qYw8zPJRIJo9JlY",
+   "items": [
+    {
+     "id": "1UCEyUTE8KSb1A7_JD8DCvx2Ut8NqvK0Z",
+     "title": "STEVE AOKI Flyer",
+     "file": "DGXXL_STEVE_AOKI_Flyer.png",
+     "type": "image",
+     "sizeMB": 4.3
+    },
+    {
+     "id": "1o8r1tGt1kzxYkmj0dM6cz69EO0BiIZjO",
+     "title": "Cake Face 9x16 1",
+     "file": "Cake Face 9x16 1.mp4",
+     "type": "video",
+     "sizeMB": 10.6
+    },
+    {
+     "id": "1HiOR8GiPvOLSqLxDnXC52VDp9wC--_cT",
+     "title": "Video-29945",
+     "file": "Video-29945.mp4",
+     "type": "video",
+     "sizeMB": 10.6
+    },
+    {
+     "id": "1fIx4J1cJDhhajmqKNI13S34-rCXlFJnD",
+     "title": "POPCORNmonte8",
+     "file": "POPCORNmonte8.mp4",
+     "type": "video",
+     "sizeMB": 103.9
+    }
+   ]
+  }
+ ]
+}
