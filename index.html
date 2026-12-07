@@ -90,7 +90,7 @@ tr.me td{background:rgba(255,46,46,.10)}
 .nm{display:block;color:var(--muted);font-size:12.5px}
 .tag{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:1px 6px;margin-right:4px;white-space:nowrap;text-decoration:none;display:inline-block}
 a.tag:hover{color:var(--text);border-color:var(--accent)}
-.tag.grp{color:var(--accent2);border-color:rgba(255,46,46,.55)}.tag.grp.new{color:var(--gold);border-color:rgba(246,195,67,.55)}
+.tag.st{color:var(--accent2);border-color:rgba(255,46,46,.55)}.tag.multi{color:var(--gold);border-color:rgba(246,195,67,.55)}
 .me-card table.by-state{background:rgba(0,0,0,.25)}
 /* table headings stick just under the sticky site header instead of sliding beneath it */
 table{overflow:clip}
@@ -171,6 +171,8 @@ footer{border-top:3px solid var(--accent);display:flex;gap:14px;align-items:flex
 footer::before{content:"";flex:0 0 auto;width:48px;height:21px;background:url(dg-logo.png) no-repeat left center/contain;margin-top:1px}
 @media(max-width:560px){.hero .eyebrow{white-space:nowrap;font-size:9.5px;letter-spacing:.1em}.hero-top img{height:26px}h1{font-size:30px}h2{font-size:18px}.hero::before{font-size:100px;right:40px}.hero::after{width:90px;right:-50px}body{background-size:320px auto,auto,auto}}
 .live-note{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;width:max-content;max-width:100%;padding:7px 14px;border:1px solid var(--accent);border-radius:999px;font:800 12px/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:.08em;text-transform:uppercase;color:var(--text);background:rgba(255,46,46,.08)}
+.live-note[hidden]{display:none}
+.upd-wrap:has(>.live-note[hidden]){padding-top:14px}
 .upd-wrap{padding-bottom:0}
 .upd-wrap+main>.back{margin-top:14px}
 .live-note .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto}
@@ -306,12 +308,15 @@ function teamStats(id){
 }
 const LINKS_LIVE = false;   // set to true once the codes are created in Megatix
 const copyBtn = r => LINKS_LIVE ? `<button class="btn ghost sm" data-copy="${esc(r.l)}">Copy<span class="hide-sm"> link</span></button>` : `<span class="pill soon">Link coming</span>`;
-const grpTag = g => `<span class="tag grp${g==='New team'?' new':''}">${esc(g)}</span>`;
-const stTag = s => stateId[s] ? `<a class="tag" href="#team-${stateId[s]}">${esc(s)}</a>` : `<span class="tag">${esc(s)}</span>`;
+const multiTag = `<span class="tag multi">Multi-state</span>`;
+const stTag = s => stateId[s] ? `<a class="tag st" href="#team-${stateId[s]}">${esc(s)}</a>` : `<span class="tag st">${esc(s)}</span>`;
 const codesOf = p => p.codes.map(c=>`<span class="code">${esc(c)}</span>`).join(' <span class="small">/</span> ');
-const personTags = p => p.g.map(grpTag).join('') + p.s.map(stTag).join('');
+// Teams are not shown. Tags = the person's state(s); multi-state people get a Multi-state tag plus every state.
+const personTags = p => (p.s.length>1 ? multiTag : '') + p.s.map(stTag).join('');
 const personCell = p => `${codesOf(p)}${p.n?`<span class="nm">${esc(p.n)}</span>`:''}`;
-const rowCell = r => `<span class="code">${esc(r.c)}</span> ${grpTag(r.g)}${r.n?`<span class="nm">${esc(r.n)}</span>`:''}`;
+// State pages: show Multi-state and the person's OTHER states, if any
+const otherStates = r => { const p = byPid[r.pid]; const o = p ? p.s.filter(s=>s!==r.s) : []; return o.length ? multiTag + o.map(stTag).join('') : ''; };
+const rowCell = r => `<span class="code">${esc(r.c)}</span> ${otherStates(r)}${r.n?`<span class="nm">${esc(r.n)}</span>`:''}`;
 const incentivesFor = id => INCENTIVES.filter(x=>x.team==='all' || x.team===id);
 
 function foot(){
@@ -339,7 +344,7 @@ function meCard(p){
     <div class="prog"><i style="width:${pct}%"></i></div>
     ${multi?`<div class="small" style="margin:16px 0 8px">Your sales by state</div>
     <table class="by-state"><thead><tr><th>State</th><th class="n">Tickets</th><th class="n">${W7}</th>${LINKS_LIVE?'<th class="n">Ticket link</th>':''}</tr></thead><tbody>${
-      p.rows.map(r=>`<tr><td>${stTag(r.s)} ${grpTag(r.g)}<span class="nm">${esc(r.c)}</span></td><td class="n"><b>${fmt(r.tot)}</b></td><td class="n">${fmt(r.w)}</td>${LINKS_LIVE?`<td class="n">${copyBtn(r)}</td>`:''}</tr>`).join('')
+      p.rows.map(r=>`<tr><td>${stTag(r.s)}<span class="nm">${esc(r.c)}</span></td><td class="n"><b>${fmt(r.tot)}</b></td><td class="n">${fmt(r.w)}</td>${LINKS_LIVE?`<td class="n">${copyBtn(r)}</td>`:''}</tr>`).join('')
     }</tbody></table>`:''}
   </div>`;
 }
@@ -390,8 +395,8 @@ function bindHome(){
     const hits = PEOPLE.filter(p=>p.codes.some(c=>c.toUpperCase().includes(q)) || (p.n && p.n.toUpperCase().includes(q)))
       .sort((a,b)=>b.tot-a.tot).slice(0,6);
     if(!hits.length){ out.innerHTML='<div class="note">Nothing found. Check the spelling, or ask your team lead.</div>'; return; }
-    out.innerHTML = `<table style="margin-top:12px"><thead><tr><th>Code</th><th class="hide-sm">Team · state</th><th class="n">Tickets</th><th class="n">Rank</th><th></th></tr></thead><tbody>${
-      hits.map(p=>`<tr><td>${personCell(p)}</td><td class="hide-sm">${personTags(p)}</td><td class="n"><b>${fmt(p.tot)}</b></td><td class="n">${RANK[p.pid]?'#'+RANK[p.pid]:'—'}</td><td class="n"><button class="btn sm" data-me="${esc(p.pid)}">This is me</button></td></tr>`).join('')
+    out.innerHTML = `<table style="margin-top:12px"><thead><tr><th>Code</th><th class="n">Tickets</th><th class="n">Rank</th><th></th></tr></thead><tbody>${
+      hits.map(p=>`<tr><td>${personCell(p)}<div class="lb-tags">${personTags(p)}</div></td><td class="n"><b>${fmt(p.tot)}</b></td><td class="n">${RANK[p.pid]?'#'+RANK[p.pid]:'—'}</td><td class="n"><button class="btn sm" data-me="${esc(p.pid)}">This is me</button></td></tr>`).join('')
     }</tbody></table>`;
   });
 }
@@ -606,11 +611,11 @@ let lbPeriod = 'all', lbAll = false;
 function viewLeaderboard(){
   return `
   <a class="back" href="#home">← Home</a>
-  <div style="margin-top:16px"><span class="pill gold">Event-wide · every state · both teams</span></div>
+  <div style="margin-top:16px"><span class="pill gold">Event-wide · every state</span></div>
   <h1 style="margin-top:10px">Event-wide <em>leaderboard</em></h1>
   <p class="sub">One board for the whole of DG XXL 2027. Every promoter in Melbourne, Sydney, Brisbane, Perth and Adelaide is ranked together here, by person. If you sell in more than one state, your sales are added up.</p>
   <div class="card hot" style="margin-top:14px"><b style="font-size:17px">🏆 This is the whole event, not just your state</b>
-    <div class="small">Your rank here is against every DG promoter in Australia. Team vs team and state vs state sit underneath.</div></div>
+    <div class="small">Your rank here is against every DG promoter in Australia. State vs state sits underneath.</div></div>
   <div class="tools"><div class="seg" id="lp"><button data-p="all">All time</button><button data-p="week">${W7}</button></div></div>
   <div id="lb"></div>
   ${foot()}`;
@@ -624,21 +629,14 @@ function bindLeaderboard(){
     const rk = rankList(all, per);
     const top = lbAll ? all : all.slice(0,25);
     const mine = ME ? all.findIndex(p=>p.pid===ME) : -1;
-    const teams = GROUPS.map(g=>({g, v:sumBy(ROWS.filter(r=>r.g===g),per)})).sort((a,b)=>b.v-a.v);
-    const tmax = Math.max(1,...teams.map(x=>x.v));
     const st = STATES.map(s=>({s, v:sumBy(ROWS.filter(r=>r.s===s),per)})).sort((a,b)=>b.v-a.v);
     const smax = Math.max(1,...st.map(x=>x.v));
     const row = (p,i)=>`<tr class="top${rk[i]}${p.pid===ME?' me':''}"><td class="rk">${rk[i]}</td><td>${codesOf(p)}<div class="lb-tags">${personTags(p)}</div></td><td class="n"><b>${fmt(val(p,per))}</b></td></tr>`;
     document.getElementById('lb').innerHTML = `
     <h2>Event-wide rankings · all promoters</h2>
-    ${top.length?`<table><thead><tr><th>#</th><th>Promoter · team · state</th><th class="n">Tickets</th></tr></thead><tbody>${
+    ${top.length?`<table><thead><tr><th>#</th><th>Promoter · state</th><th class="n">Tickets</th></tr></thead><tbody>${
       top.map(row).join('')}${(!lbAll && mine>=25)?`<tr><td colspan="3" class="small" style="text-align:center">…</td></tr>${row(all[mine],mine)}`:''}
     </tbody></table>${all.length>top.length?`<div style="margin-top:10px"><button class="btn ghost" id="lall">Show all ${fmt(all.length)} promoters</button></div>`:''}`:'<div class="empty">No sales in this period yet.</div>'}
-
-    <h2>Team vs team</h2>
-    <div class="card"><div class="bars">${
-      teams.map((x,i)=>`<div class="bar${i===0&&x.v?' lead':''}"><span>${esc(x.g)}</span><div class="track"><div class="fill" style="width:${(x.v/tmax*100).toFixed(1)}%"></div></div><div class="v">${fmt(x.v)}</div></div>`).join('')
-    }</div><div class="small" style="margin-top:10px">Tickets sold with each team's codes, across every state.</div></div>
 
     <h2>State vs state</h2>
     <div class="card"><div class="bars">${

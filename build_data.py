@@ -61,7 +61,10 @@ def parse_sale(v):
 
 def main():
     roster = read(ROSTER)
-    sales = read(SALES)
+    # No sales file = launch mode: every promoter shows 0 and the site hides sales figures
+    sales = read(SALES) if os.path.exists(SALES) else []
+    if not sales:
+        print("No sales-by-code.csv: building with NO sales data.")
 
     # sales keyed on (CODE, state); sum in case a key appears twice
     sale, seen, dups = {}, defaultdict(int), []
