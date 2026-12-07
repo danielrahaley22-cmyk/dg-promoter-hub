@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROSTER = os.path.join(HERE, "hub-roster.csv")
 SALES = os.path.join(HERE, "sales-by-code.csv")
 OUT = os.path.join(HERE, "data.js")
-SOURCE = "DG promoter list (29 Nov) + DG sales data"
+SOURCE = "DG July 2027 team sheets + DG sales data"
 STATES = ["Melbourne", "Sydney", "Brisbane", "Perth", "Adelaide"]
 
 

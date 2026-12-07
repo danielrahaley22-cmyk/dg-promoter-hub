@@ -320,7 +320,7 @@ const rowCell = r => `<span class="code">${esc(r.c)}</span> ${otherStates(r)}${r
 const incentivesFor = id => INCENTIVES.filter(x=>x.team==='all' || x.team===id);
 
 function foot(){
-  return `<footer>Promoters come from the DG promoter list (29 Nov). Sales${META.updated?` up to ${esc(day(META.updated))}`:''} come from DG sales data, counted only in the state each code is rostered for. No sales dollars, phone numbers or emails are shown here.</footer>`;
+  return `<footer>Promoters come from the DG July 2027 team sheets. Sales${META.updated?` up to ${esc(day(META.updated))}`:''} come from DG sales data, counted only in the state each code is rostered for. No sales dollars, phone numbers or emails are shown here.</footer>`;
 }
 
 // ---------------- Personal card ----------------
