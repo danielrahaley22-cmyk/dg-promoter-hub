@@ -624,7 +624,7 @@ function bindLeaderboard(){
   const draw = ()=>{
     document.querySelectorAll('#lp button').forEach(b=>b.classList.toggle('on', b.dataset.p===lbPeriod));
     const per = lbPeriod;
-    if(!ROWS.some(r=>r.tot>0)){ document.getElementById('lb').innerHTML='<div class="note">No sales yet. The leaderboard and the team and state charts fill in once sales come through.</div>'; return; }
+    if(!ROWS.some(r=>r.tot>0)){ document.getElementById('lb').innerHTML='<div class="note">No sales yet. The leaderboard and the state chart fill in once sales come through.</div>'; return; }
     const all = PEOPLE.filter(p=>val(p,per)>0).sort((a,b)=>val(b,per)-val(a,per) || b.tot-a.tot || a.codes[0].localeCompare(b.codes[0]));
     const rk = rankList(all, per);
     const top = lbAll ? all : all.slice(0,25);
